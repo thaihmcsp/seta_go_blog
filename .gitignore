@@ -1,0 +1,7 @@
+.env
+/vendor
+/bin
+/dist
+/.idea
+/.vscode
+**/*.log
