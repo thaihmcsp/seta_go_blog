@@ -57,7 +57,7 @@ func (s *PostService) Create(ctx context.Context, p *models.Post) (*models.Post,
 			ID:      p.ID,
 			Title:   p.Title,
 			Content: p.Content,
-			Tags:    p.Tags,
+			Tags:    []string(p.Tags), // <-- cast
 		})
 	}( *out)
 
@@ -104,7 +104,7 @@ func (s *PostService) Update(ctx context.Context, p *models.Post) (*models.Post,
 			ID:      p.ID,
 			Title:   p.Title,
 			Content: p.Content,
-			Tags:    p.Tags,
+			Tags:    []string(p.Tags), // <-- cast
 		})
 	}( *p)
 
